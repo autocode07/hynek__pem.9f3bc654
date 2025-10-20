@@ -124,6 +124,7 @@ class Key(AbstractPEMObject):
     """
     A secret key of unknown type.
     """
+    pass
 
 
 class RSAPrivateKey(Key):
