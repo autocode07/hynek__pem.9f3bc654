@@ -24,12 +24,8 @@ class AbstractPEMObject(ABC):
     """
 
     def __init__(self, pem_bytes):
-        # type: (Union[text_type, bytes]) -> None
-        if isinstance(pem_bytes, text_type):
-            self._pem_bytes = pem_bytes.encode("ascii")  # type: bytes
-        else:
-            self._pem_bytes = pem_bytes  # type: bytes
-        self._sha1_hexdigest = None  # type: Optional[str]
+        """TODO: Implement this function"""
+        self._pem_bytes = pem_bytes
 
     def __str__(self):
         # type: () -> str
