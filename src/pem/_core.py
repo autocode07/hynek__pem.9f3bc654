@@ -118,6 +118,7 @@ class CertificateRevocationList(AbstractPEMObject):
 
     .. versionadded:: 18.2.0
     """
+    pass
 
 
 class Key(AbstractPEMObject):
