@@ -130,6 +130,7 @@ class RSAPrivateKey(Key):
     """
     A secret RSA key.
     """
+    pass
 
 
 class DHParameters(AbstractPEMObject):
